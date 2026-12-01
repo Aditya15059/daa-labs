@@ -1,39 +1,31 @@
 # Design and Analysis of Algorithms (DAA) Lab
 
-Python implementations for all 9 experiments in the DAA lab manual.
+Python implementations of the nine DAA lab programs, organized by **program name** rather than experiment number.
 
 ## Requirements
 - Python 3.8 or later
-- No third-party packages are required.
+- No third-party packages required
 
-## Experiments
+## Programs
 
-| No. | Topic | Program |
+| Program | Python file | Algorithm guide |
 |---|---|---|
-| 01 | Linear Search, Largest Number, Sum of List | [exp1.py](Experiment-01/exp1.py) |
-| 02 | Tower of Hanoi | [exp2.py](Experiment-02/exp2.py) |
-| 03 | Binary Search, Merge Sort, Quick Sort | [exp3.py](Experiment-03/exp3.py) |
-| 04 | Strassen's Matrix Multiplication | [exp4.py](Experiment-04/exp4.py) |
-| 05 | 0/1 Knapsack and Graph Coloring | [exp5.py](Experiment-05/exp5.py) |
-| 06 | 8-Queens using Backtracking | [exp6.py](Experiment-06/exp6.py) |
-| 07 | Traveling Salesperson (Held-Karp DP) | [exp7.py](Experiment-07/exp7.py) |
-| 08 | Minimum Cost Spanning Tree (Kruskal and Prim) | [exp8.py](Experiment-08/exp8.py) |
-| 09 | Directed and Undirected Graph Adjacency Matrix | [exp9.py](Experiment-09/exp9.py) |
-
-Each experiment folder contains:
-- The Python source program.
-- `ALGORITHM.md` with the step-by-step algorithm, sample result, and complexity.
+| Linear Search, Largest Number and Sum | [Linear-Search-Largest-Sum.py](Linear-Algorithms/Linear-Search-Largest-Sum.py) | [ALGORITHM.md](Linear-Algorithms/ALGORITHM.md) |
+| Tower of Hanoi | [Tower-of-Hanoi.py](Tower-of-Hanoi/Tower-of-Hanoi.py) | [ALGORITHM.md](Tower-of-Hanoi/ALGORITHM.md) |
+| Binary Search, Merge Sort and Quick Sort | [Binary-Search-Merge-Sort-Quick-Sort.py](Divide-and-Conquer-Algorithms/Binary-Search-Merge-Sort-Quick-Sort.py) | [ALGORITHM.md](Divide-and-Conquer-Algorithms/ALGORITHM.md) |
+| Strassen's Matrix Multiplication | [Strassens-Matrix-Multiplication.py](Strassens-Matrix-Multiplication/Strassens-Matrix-Multiplication.py) | [ALGORITHM.md](Strassens-Matrix-Multiplication/ALGORITHM.md) |
+| Knapsack and Graph Coloring | [Knapsack-and-Graph-Coloring.py](Knapsack-and-Graph-Coloring/Knapsack-and-Graph-Coloring.py) | [ALGORITHM.md](Knapsack-and-Graph-Coloring/ALGORITHM.md) |
+| 8-Queens | [Eight-Queens.py](Eight-Queens/Eight-Queens.py) | [ALGORITHM.md](Eight-Queens/ALGORITHM.md) |
+| Traveling Salesperson (Dynamic Programming) | [Traveling-Salesperson-Dynamic-Programming.py](Traveling-Salesperson/Traveling-Salesperson-Dynamic-Programming.py) | [ALGORITHM.md](Traveling-Salesperson/ALGORITHM.md) |
+| Minimum Spanning Tree (Kruskal and Prim) | [Kruskal-and-Prim-MST.py](Minimum-Spanning-Tree/Kruskal-and-Prim-MST.py) | [ALGORITHM.md](Minimum-Spanning-Tree/ALGORITHM.md) |
+| Directed and Undirected Graph Adjacency Matrix | [Directed-Undirected-Adjacency-Matrix.py](Graph-Adjacency-Matrix/Directed-Undirected-Adjacency-Matrix.py) | [ALGORITHM.md](Graph-Adjacency-Matrix/ALGORITHM.md) |
 
 ## Run a program
 
-From the repository root, run for example:
+Run a file from the repository root, for example:
 
 ```bash
-python Experiment-01/exp1.py
+python Linear-Algorithms/Linear-Search-Largest-Sum.py
 ```
 
-Replace `Experiment-01/exp1.py` with the program you want to execute.
-
-## Notes
-- The programs follow the examples and approach in the supplied DAA lab manual.
-- Graph vertices in the programs are numbered from 0 unless the output explicitly converts them to 1-based numbering.
+Each program folder contains its Python source and an `ALGORITHM.md` with step-by-step instructions, sample result, and complexity.
